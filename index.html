@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Marketing Agency</title>
+  <style>
+    /* Global Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #333;
+    }
+
+    h1, h2, h3 {
+      margin-bottom: 1rem;
+    }
+
+    a {
+      text-decoration: none;
+      color: white;
+    }
+
+    button {
+      background: #ff4b2b;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #e8431f;
+    }
+
+    /* Navbar */
+    nav {
+      background: #111;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav h2 {
+      color: #ff4b2b;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav ul li a {
+      color: white;
+      font-weight: bold;
+    }
+
+    /* Hero */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f') center/cover no-repeat;
+      color: white;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 1rem;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+    }
+
+    .hero p {
+      margin: 1rem 0;
+      font-size: 1.2rem;
+      max-width: 600px;
+    }
+
+    /* Services */
+    .services {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .services h2 {
+      margin-bottom: 2rem;
+    }
+
+    .service-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .service {
+      padding: 2rem;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background: #fafafa;
+      transition: transform 0.3s;
+    }
+
+    .service:hover {
+      transform: translateY(-5px);
+    }
+
+    /* Testimonials */
+    .testimonials {
+      background: #f4f4f4;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .testimonial {
+      max-width: 600px;
+      margin: 1rem auto;
+      font-style: italic;
+    }
+
+    /* Call to Action */
+    .cta {
+      background: #ff4b2b;
+      color: white;
+      text-align: center;
+      padding: 3rem 2rem;
+    }
+
+    .cta h2 {
+      margin-bottom: 1rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h2>MarketingPro</h2>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <h1>Grow Your Business With Us</h1>
+    <p>We help businesses increase sales and visibility through effective digital marketing strategies.</p>
+    <button>Get Started</button>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <h2>Our Services</h2>
+    <div class="service-container">
+      <div class="service">
+        <h3>SEO Optimization</h3>
+        <p>Boost your website ranking and get discovered on Google.</p>
+      </div>
+      <div class="service">
+        <h3>Social Media Marketing</h3>
+        <p>Engage with your audience and grow your online presence.</p>
+      </div>
+      <div class="service">
+        <h3>Pay-Per-Click Ads</h3>
+        <p>Run effective ad campaigns that convert visitors into customers.</p>
+      </div>
+      <div class="service">
+        <h3>Content Strategy</h3>
+        <p>Deliver valuable content to attract and retain your audience.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials" id="testimonials">
+    <h2>What Our Clients Say</h2>
+    <p class="testimonial">"MarketingPro helped us triple our online sales in just 6 months!" - Sarah, E-commerce Owner</p>
+    <p class="testimonial">"Thanks to their SEO strategy, our business is ranking #1 in Google." - John, Startup Founder</p>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact">
+    <h2>Ready to Scale Your Business?</h2>
+    <p>Contact us today and let’s create a custom marketing strategy for you.</p>
+    <button>Contact Us</button>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 MarketingPro. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
